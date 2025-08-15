@@ -1,0 +1,15 @@
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.csproj.AssemblyReference.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.AssemblyInfoInputs.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.AssemblyInfo.cs
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.csproj.CoreCompileInputs.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\bin\Debug\net9.0\Application.deps.json
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\bin\Debug\net9.0\Application.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\bin\Debug\net9.0\Application.pdb
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\bin\Debug\net9.0\Persistent.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\bin\Debug\net9.0\Persistent.pdb
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Applicat.44B5EDA2.Up2Date
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\refint\Application.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\Application.pdb
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Application\obj\Debug\net9.0\ref\Application.dll

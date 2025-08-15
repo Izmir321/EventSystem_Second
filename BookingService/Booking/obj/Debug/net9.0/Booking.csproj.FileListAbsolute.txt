@@ -1,0 +1,7 @@
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.csproj.AssemblyReference.cache
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.AssemblyInfoInputs.cache
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.AssemblyInfo.cs
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.csproj.CoreCompileInputs.cache
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\iz\Desktop\EventSystem_second\BookingService\Booking\obj\Debug\net9.0\Booking.MvcApplicationPartsAssemblyInfo.cache

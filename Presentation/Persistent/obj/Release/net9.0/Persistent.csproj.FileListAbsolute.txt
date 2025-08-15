@@ -1,0 +1,14 @@
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\bin\Release\net9.0\Persistent.deps.json
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\bin\Release\net9.0\Persistent.runtimeconfig.json
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\bin\Release\net9.0\Persistent.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\bin\Release\net9.0\Persistent.pdb
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.csproj.AssemblyReference.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.AssemblyInfoInputs.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.AssemblyInfo.cs
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.csproj.CoreCompileInputs.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\refint\Persistent.dll
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.pdb
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\Persistent.genruntimeconfig.cache
+C:\Users\iz\Desktop\EventSystem_second\Presentation\Persistent\obj\Release\net9.0\ref\Persistent.dll

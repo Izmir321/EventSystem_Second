@@ -1,0 +1,342 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\presentation\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\repositories\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\repositories\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\presentation\\presentation.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\application\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|solutionrelative:application\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\application\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|solutionrelative:application\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\entities\\eventpackageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\entities\\eventpackageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\application\\models\\createeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|solutionrelative:application\\models\\createeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\entities\\evententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\entities\\evententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\repositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\repositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\application\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|solutionrelative:application\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\repositories\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\repositories\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\application\\models\\eventresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D39CEB-1BEF-4513-A56D-FB249AED0BE2}|Application\\Application.csproj|solutionrelative:application\\models\\eventresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\models\\repositoryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\models\\repositoryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\contexts\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\contexts\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EE2CDE7D-086D-488C-A824-F7C0F536D3D1}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\entities\\packageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\entities\\packageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\presentation\\persistent\\migrations\\20250815092902_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C33FAF-2278-419D-B5EF-B0F5909D79A0}|Persistent\\Persistent.csproj|solutionrelative:persistent\\migrations\\20250815092902_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Services\\IEventService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\IEventService.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Services\\IEventService.cs",
+              "RelativeToolTip": "Application\\Services\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:58:03.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\EventService.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Services\\EventService.cs",
+              "RelativeToolTip": "Application\\Services\\EventService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:53:20.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Presentation.http",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Presentation.http",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.http",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Presentation.http",
+              "RelativeToolTip": "Presentation\\Presentation.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-14T22:50:45.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:50:34.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\appsettings.json",
+              "RelativeToolTip": "Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T21:34:11.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateEventRequest.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Models\\CreateEventRequest.cs",
+              "RelativeDocumentMoniker": "Application\\Models\\CreateEventRequest.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Models\\CreateEventRequest.cs",
+              "RelativeToolTip": "Application\\Models\\CreateEventRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:18:40.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Persistent\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Persistent\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:59:56.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventPackageEntity.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Entities\\EventPackageEntity.cs",
+              "RelativeDocumentMoniker": "Persistent\\Entities\\EventPackageEntity.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Entities\\EventPackageEntity.cs",
+              "RelativeToolTip": "Persistent\\Entities\\EventPackageEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:22:21.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\EventRepository.cs",
+              "RelativeDocumentMoniker": "Persistent\\Repositories\\EventRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\EventRepository.cs",
+              "RelativeToolTip": "Persistent\\Repositories\\EventRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:13:23.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventEntity.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Entities\\EventEntity.cs",
+              "RelativeDocumentMoniker": "Persistent\\Entities\\EventEntity.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Entities\\EventEntity.cs",
+              "RelativeToolTip": "Persistent\\Entities\\EventEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:46:30.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T01:32:29.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250815092902_Init.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Migrations\\20250815092902_Init.cs",
+              "RelativeDocumentMoniker": "Persistent\\Migrations\\20250815092902_Init.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Migrations\\20250815092902_Init.cs",
+              "RelativeToolTip": "Persistent\\Migrations\\20250815092902_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:29:02.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Persistent\\Repositories\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\IBaseRepository.cs",
+              "RelativeToolTip": "Persistent\\Repositories\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T01:16:45.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Application\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Models\\Event.cs",
+              "RelativeToolTip": "Application\\Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T01:20:43.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T05:03:31.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\IEventRepository.cs",
+              "RelativeDocumentMoniker": "Persistent\\Repositories\\IEventRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Repositories\\IEventRepository.cs",
+              "RelativeToolTip": "Persistent\\Repositories\\IEventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:26:52.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PackageEntity.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Entities\\PackageEntity.cs",
+              "RelativeDocumentMoniker": "Persistent\\Entities\\PackageEntity.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Entities\\PackageEntity.cs",
+              "RelativeToolTip": "Persistent\\Entities\\PackageEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:22:24.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventResult.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Models\\EventResult.cs",
+              "RelativeDocumentMoniker": "Application\\Models\\EventResult.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Application\\Models\\EventResult.cs",
+              "RelativeToolTip": "Application\\Models\\EventResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:20:08.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RepositoryResult.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Models\\RepositoryResult.cs",
+              "RelativeDocumentMoniker": "Persistent\\Models\\RepositoryResult.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Models\\RepositoryResult.cs",
+              "RelativeToolTip": "Persistent\\Models\\RepositoryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T23:11:59.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Contexts\\DataContext.cs",
+              "RelativeDocumentMoniker": "Persistent\\Contexts\\DataContext.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\Presentation\\Persistent\\Contexts\\DataContext.cs",
+              "RelativeToolTip": "Persistent\\Contexts\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:48:30.416Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\models\\createbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\models\\createbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\models\\bookingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\models\\bookingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\service\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\service\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\data\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\data\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\data\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\data\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\data\\repositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\data\\repositories\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\data\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\data\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\models\\repositoryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\models\\repositoryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|c:\\users\\iz\\desktop\\eventsystem_second\\bookingservice\\booking\\entities\\bookingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2834DCA8-3254-402E-8C70-29F4B23036A0}|Booking\\Booking.csproj|solutionrelative:booking\\entities\\bookingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Booking\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Booking\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:06:57.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\appsettings.json",
+              "RelativeDocumentMoniker": "Booking\\appsettings.json",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\appsettings.json",
+              "RelativeToolTip": "Booking\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T13:05:27.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateBookingRequest.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Models\\CreateBookingRequest.cs",
+              "RelativeDocumentMoniker": "Booking\\Models\\CreateBookingRequest.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Models\\CreateBookingRequest.cs",
+              "RelativeToolTip": "Booking\\Models\\CreateBookingRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:04:47.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingResult.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Models\\BookingResult.cs",
+              "RelativeDocumentMoniker": "Booking\\Models\\BookingResult.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Models\\BookingResult.cs",
+              "RelativeToolTip": "Booking\\Models\\BookingResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:04:36.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Service\\BookingService.cs",
+              "RelativeDocumentMoniker": "Booking\\Service\\BookingService.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Service\\BookingService.cs",
+              "RelativeToolTip": "Booking\\Service\\BookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:04:18.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Booking\\Data\\Repositories\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\IBaseRepository.cs",
+              "RelativeToolTip": "Booking\\Data\\Repositories\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:03:36.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Booking\\Data\\Repositories\\IBookingRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\IBookingRepository.cs",
+              "RelativeToolTip": "Booking\\Data\\Repositories\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:59:10.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Booking\\Data\\Repositories\\BookingRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "Booking\\Data\\Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwB8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:57:33.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Booking\\Data\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Booking\\Data\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:51:22.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Program.cs",
+              "RelativeDocumentMoniker": "Booking\\Program.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Program.cs",
+              "RelativeToolTip": "Booking\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:55:17.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "Booking\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Data\\DataContext.cs",
+              "RelativeToolTip": "Booking\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:54:25.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RepositoryResult.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Models\\RepositoryResult.cs",
+              "RelativeDocumentMoniker": "Booking\\Models\\RepositoryResult.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Models\\RepositoryResult.cs",
+              "RelativeToolTip": "Booking\\Models\\RepositoryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:53:09.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookingEntity.cs",
+              "DocumentMoniker": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Entities\\BookingEntity.cs",
+              "RelativeDocumentMoniker": "Booking\\Entities\\BookingEntity.cs",
+              "ToolTip": "C:\\Users\\iz\\Desktop\\EventSystem_second\\BookingService\\Booking\\Entities\\BookingEntity.cs",
+              "RelativeToolTip": "Booking\\Entities\\BookingEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:45:11.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
